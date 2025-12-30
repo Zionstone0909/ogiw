@@ -1,0 +1,8 @@
+{
+  "name": "LogiTrack Pro - Trade & Logistics Management System",
+  "description": "A comprehensive enterprise-grade platform for managing global trade operations, logistics documentation, customs examinations, and financial transactions. Features a robust role-based access control system, real-time dashboards, and AI-powered document analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
